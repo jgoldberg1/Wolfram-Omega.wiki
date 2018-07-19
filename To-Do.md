@@ -2,9 +2,9 @@ UPDATED:
 # Wolfram Omega
 ## Bugs - 
 - When I am finished typing my variables, I cannot exit out because the keyboard persists and I can’t click calculate. 
-- Case sensitive, I get an error for typing “Force” but not for “force”, we need to look into make these words not case sensitive.
+- Case sensitive, I get an error for typing “Force” but not for “force”, we need to look into make these words not case sensitive (FIXED). 
 ## Things to add -
-- Delete feature, I’m thinking a button to the far right of the variable label which upon a user pressing it, removes the variable label from the list. 
+- Delete feature, I’m thinking a button to the far right of the variable label which upon a user pressing it, removes the variable label from the list (FIXED). 
 - App Icon, if we want to ship to the app store we need an icon
 ## Things to modify - 
 - Video frame, it covers over a label and it needs to be better constrained and fit.
