@@ -7,6 +7,9 @@
 - allow for extraneous variables **
   - be able to select "find a solution with all variables" or "find a solution with at least some of them"
 - make formulas actually display
-
+- autocomplete *
+- explain more 
+  - fix where the mp4 covers up the text
+ 
 *not mvp
 ** kind of mvp
