@@ -3,7 +3,8 @@ UPDATED:
 ## Bugs - 
 - When I am finished typing my variables, I cannot exit out because the keyboard persists and I can’t click calculate (FIXED).
 - Case sensitive, I get an error for typing “Force” but not for “force”, we need to look into make these words not case sensitive (FIXED).
-- Spaces make the word wrong (FIXED). BUT, if there is more than one space in between of a word, then there is an error, we need to make the whitespace feature more representative of these issues.   
+- Spaces make the word wrong (FIXED). BUT, if there is more than one space in between of a word, then there is an error, we need to make the whitespace feature more representative of these issues. 
+- Shreeja's changes are not working even though they worked on another copy  
 ## Things to add -
 - Delete feature, I’m thinking a button to the far right of the variable label which upon a user pressing it, removes the variable label from the list (FIXED). 
 - App Icon, if we want to ship to the app store we need an icon
