@@ -1,13 +1,10 @@
-# My App Name
-[1-2 sentence description of the app]
-​
+# Wolfram Omega
+Users input variables from physics homework problems and the app outputs possible formulas that can be used with those variables. It does not solve the equation for the user but merely presents possible formulas that they can use.
 ## Audience
-[Who cares/uses it? why?]
-​
+ This app is ideal for students taking physics in high school, specifically those who are taking Physics C: Mechanics AP. 
 ## Experience
-A user opens the app... [complete this thought]
-​
-# Technical
+Users will open up the app and will be able to type in variables such as "acceleration" or "mass" and find an output of certain equations they can use such as "F = ma". They can also type in symbols such as "a" or "m" and still get "F = ma".
+​# Technical
 ## Models
 [What data are we dealing with? What classes will we create for that data?]
 ​
