@@ -8,8 +8,8 @@ UPDATED:
 - Delete feature, I’m thinking a button to the far right of the variable label which upon a user pressing it, removes the variable label from the list (FIXED). 
 - App Icon, if we want to ship to the app store we need an icon
 ## Things to modify - 
-- Video frame, it covers over a label and it needs to be better constrained and fit.
-- Currently there are no formulas that are displaying and we need to figure out how to get the images to show up, worst case, we just display the equations as labels.
+- Video frame, it covers over a label and it needs to be better constrained and fit (FIXED).
+- Currently there are no formulas that are displaying and we need to figure out how to get the images to show up, worst case, we just display the equations as labels (FIXED).
 - Label sizes are a little off, this is an easy fix and can be done on Friday.
 - Repeating variables (FIXED)
 ## Optional features - 
