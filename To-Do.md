@@ -12,6 +12,8 @@ UPDATED:
 - Label sizes are a little off, this is an easy fix and can be done on Friday.
 ## Optional features - 
 - Label of what the equation actually is like the name of it (this seems more like a needed feature but bc of time it has become optional).
+- Account for substitution circumstances
+- Build our own keyboard to display that comes with symbols like theta, alpha, etc. 
 - Save functionality to allow users to save certain equations.
 - A way for users to tap on cells to introduce a new view that explains the equation in more depth, the context in what it is used in, and perhaps even an example (this could take a while).
 - Extend beyond just physics c mechanics AP equations and go full college board and into intro college 
