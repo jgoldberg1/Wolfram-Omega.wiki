@@ -11,6 +11,7 @@ UPDATED:
 - Video frame, it covers over a label and it needs to be better constrained and fit.
 - Currently there are no formulas that are displaying and we need to figure out how to get the images to show up, worst case, we just display the equations as labels.
 - Label sizes are a little off, this is an easy fix and can be done on Friday.
+- Repeating variables
 ## Optional features - 
 - Label of what the equation actually is like the name of it (this seems more like a needed feature but bc of time it has become optional).
 - Account for substitution circumstances
